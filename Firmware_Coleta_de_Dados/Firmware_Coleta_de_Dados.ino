@@ -5,16 +5,16 @@
 const int pinoEncoder = 34;  // sinal do encoder
 
 // ==== Motor (L298N) ====
-const int ENB = 14;  // pino PWM do motor direito
-const int IN3 = 12;  // direção A
-const int IN4 = 13;  // direção B
+const int ENB = 25;  // pino PWM do motor direito
+const int IN3 = 26;  // direção A
+const int IN4 = 27;  // direção B
 int pwmMotor = 200;  // valor PWM (0–255)
 
 volatile unsigned long contadorPulsos = 0;
-const int PINO_ENCODER = 35;
+const int PINO_ENCODER = 34;
 
 const unsigned long STEP_MS = 10;  // passo de atualização (mais pontos)
-const int BUCKETS = 10;            // 10 * 10 ms = 100 ms de janela
+const int BUCKETS = 15;            // 10 * 10 ms = 100 ms de janela
 unsigned int ring[BUCKETS] = { 0 };
 int idx = 0;
 

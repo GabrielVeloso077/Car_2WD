@@ -46,7 +46,7 @@ WebServer server(80);
 enum MoveState { IDLE = 0, FORWARD_2S, REVERSE_2S };
 MoveState moveState = IDLE;
 unsigned long actionStartMs = 0;
-const unsigned long ACTION_DURATION_MS = 2000;
+const unsigned long ACTION_DURATION_MS = 6000;
 
 // PWM alvo (0..100)
 volatile int pctLeft  = 50;
